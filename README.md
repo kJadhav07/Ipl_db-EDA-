@@ -33,7 +33,7 @@ The project is a hands-on data analysis assignment completed using a Jupyter Not
 ## 📂 Project Structure
 
 │
-├── Ipl_assinment.py
+├── Ipl_assinment.ipynd
 ├── Mini Project_IPL-data Analysis
 └── README.md
 ```
