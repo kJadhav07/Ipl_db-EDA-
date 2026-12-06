@@ -32,16 +32,11 @@ The project is a hands-on data analysis assignment completed using a Jupyter Not
 
 ## 📂 Project Structure
 
-```text
-IPL-Data-Analysis/
 │
 ├── Ipl_assinment.ipynb
-├── matches.csv
-├── deliveries.csv
+├── Mini Project_IPL-data Analysis
 └── README.md
 ```
-
-*Note: The CSV filenames above are examples. Keep only the files that are actually included in your repository.*
 
 ## 🔄 Project Workflow
 
@@ -141,7 +136,7 @@ Through this project, I practised:
 
 📧 Email: kavitagj2003@gamail.com
 
-**Project:** IPL Data Analysis – Exploratory Data Analysis (EDA)
+**Project:** Ipl_assinment – Exploratory Data Analysis (EDA)
 
 ## 🙏 Acknowledgement
 
